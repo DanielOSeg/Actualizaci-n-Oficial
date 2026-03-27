@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ascenso Subinspector 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-box"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="logo-text"><h1>Ascenso Subinspector</h1><span>PROMOCIÓN 2026</span></div>
+            </div>
+            <div class="sidebar-menu">
+                <p class="menu-category">TEMARIO OFICIAL</p>
+                <nav id="menu-temas"></nav>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="breadcrumbs"><i class="fa-regular fa-file-lines"></i> <span id="topbar-title">Estudio Modular</span></div>
+            </header>
+            <div class="scroll-container">
+                <div class="content-wrapper">
+                    
+                    <div id="hero-banner" class="hero-card">
+                        <div class="hero-content">
+                            <div class="badges">
+                                <span class="badge blue">ÁREA JURÍDICA</span>
+                                <span class="badge gray">Tema <span id="num-tema-badge">1</span></span>
+                            </div>
+                            <h1 id="titulo-tema-grande">Cargando...</h1>
+                            <p id="subtitulo-tema">...</p>
+                        </div>
+                        <div class="overlay"></div>
+                    </div>
+
+                    <div class="tabs-floating">
+                        <button id="btn-teoria" class="tab-btn active">
+                            <i class="fa-solid fa-book"></i> Teoría
+                        </button>
+                        <button id="btn-esquemas" class="tab-btn">
+                            <i class="fa-solid fa-diagram-project"></i> Esquemas
+                        </button>
+                        <button id="btn-mapas" class="tab-btn">
+                            <i class="fa-solid fa-sitemap"></i> Mapas
+                        </button>
+                        <button id="btn-test" class="tab-btn">
+                            <i class="fa-regular fa-circle-question"></i> Test
+                        </button>
+                    </div>
+
+                    <div class="white-card">
+                        <div id="tab-teoria" class="tab-content active markdown-body"></div>
+                        <div id="tab-esquemas" class="tab-content"></div>
+                        <div id="tab-mapas" class="tab-content"></div>
+                        <div id="tab-test" class="tab-content">
+                            <div id="lista-preguntas"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="datos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
